@@ -12,3 +12,6 @@ Saved
 *.suo
 *.xcodeproj
 *.xcworkspace
+
+# Fab Asset Folders
+Content/FreeSampleAnimationSet
